@@ -28,9 +28,9 @@ sitemap.xml, robots.txt        Référencement
 
 ## 1. Adresse du site
 
-Le site est publié à l'adresse **https://iloebaudu.github.io**, utilisée dans toutes les pages (balises `canonical`, Open Graph, données structurées), dans `sitemap.xml` et dans `robots.txt`.
+Le site est publié à l'adresse **https://iloebaudu.github.io/site-massage**, utilisée dans toutes les pages (balises `canonical`, Open Graph, données structurées), dans `sitemap.xml` et dans `robots.txt`.
 
-Si vous prenez plus tard un nom de domaine personnalisé (par exemple `https://www.lacherprise-massage.fr`), faites un **Rechercher / Remplacer dans tous les fichiers** (`Ctrl+Maj+H` dans VS Code) : remplacez `https://iloebaudu.github.io` par la nouvelle adresse, **sans `/` à la fin**.
+Si vous prenez plus tard un nom de domaine personnalisé (par exemple `https://www.lacherprise-massage.fr`), faites un **Rechercher / Remplacer dans tous les fichiers** (`Ctrl+Maj+H` dans VS Code) : remplacez `https://iloebaudu.github.io/site-massage` par la nouvelle adresse, **sans `/` à la fin**.
 
 ## 2. Modifier les tarifs
 

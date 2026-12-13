@@ -11,4 +11,4 @@
 User-agent: *
 Allow: /
 
-# Sitemap: https://iloebaudu.github.io/sitemap.xml
+# Sitemap: https://iloebaudu.github.io/site-massage/sitemap.xml
